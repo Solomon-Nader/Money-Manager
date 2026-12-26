@@ -1,0 +1,921 @@
+12-26 18:14:53.787 D/CarrierSvcBindHelper( 1046): onPackageAdded: app.familymoney
+12-26 18:14:53.789 I/SdkSandboxManager(  525): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='app.familymoney, mAppProcessToken='null'}
+12-26 18:14:53.793 D/ImsResolver( 1046): maybeAddedImsService, packageName: app.familymoney
+12-26 18:14:53.823 V/SplashScreenExceptionList(  525): SplashScreen checking exception for package app.familymoney (target sdk:34) -> false
+12-26 18:14:53.825 I/ActivityTaskManager(  525): START u0 {flg=0x10000000 cmp=app.familymoney/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-26 18:14:53.835 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@a7ca3a5 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=48673 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@78c237a} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{3d6772b app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:14:53.968 D/CoreBackPreview(  525): Window{67014d4 u0 Splash Screen app.familymoney}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f1291c3, mPriority=0, mIsAnimationCallback=false}
+12-26 18:14:54.108 I/ActivityManager(  525): Start proc 3975:app.familymoney/u0a192 for next-top-activity {app.familymoney/app.familymoney.MainActivity}
+12-26 18:14:54.146 I/SafetyLabelChangedBroadcastReceiver(  838): received broadcast packageName: app.familymoney, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-26 18:14:54.255 V/WindowManager(  525): Sent Transition #7 createdAt=12-26 18:14:53.809 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=48673 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{6324ecc Task{50a6e99 #8 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{535e515 app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:14:54.256 V/WindowManager(  525):     info={id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6324ecc Task{50a6e99 #8 type=standard A=10192:app.familymoney}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x72a47a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{6fd202a Task{f468bb5 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x6cc3b82 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:14:54.525 D/CarrierSvcBindHelper( 1046): onPackageModified: app.familymoney
+12-26 18:14:54.533 D/ImsResolver( 1046): maybeAddedImsService, packageName: app.familymoney
+12-26 18:14:54.659 I/app.familymoney( 3975): Using CollectorTypeCC GC.
+12-26 18:14:54.660 W/app.familymoney( 3975): Unexpected CPU variant for x86: x86_64.
+12-26 18:14:54.660 W/app.familymoney( 3975): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-26 18:14:54.662 E/app.familymoney( 3975): Not starting debugger since process cannot load the jdwp agent.
+12-26 18:14:54.752 D/nativeloader( 3975): Configuring clns-6 for other apk /data/app/~~OR9Ns18ucV-vCutoYSrQow==/app.familymoney-hMbtQnF-Nt9t6HWLkB16Jg==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~OR9Ns18ucV-vCutoYSrQow==/app.familymoney-hMbtQnF-Nt9t6HWLkB16Jg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/app.familymoney
+12-26 18:14:54.758 V/GraphicsEnvironment( 3975): ANGLE GameManagerService for app.familymoney: false
+12-26 18:14:54.758 V/GraphicsEnvironment( 3975): app.familymoney is not listed in per-application setting
+12-26 18:14:54.782 W/app.familymoney( 3975): Entry not found
+12-26 18:14:54.824 I/cr_WVCFactoryProvider( 3975): Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-26 18:14:54.854 I/cr_VariationsUtils( 3975): Failed reading seed file "/data/user/0/app.familymoney/app_webview/variations_seed_new"
+12-26 18:14:54.854 I/cr_VariationsUtils( 3975): Failed reading seed file "/data/user/0/app.familymoney/app_webview/variations_seed"
+12-26 18:14:54.854 I/cr_VariationsUtils( 3975): Requesting new seed from IVariationsSeedServer
+12-26 18:14:54.862 I/cr_LibraryLoader( 3975): Successfully loaded native library
+12-26 18:14:54.862 I/cr_CachingUmaRecorder( 3975): Flushed 8 samples from 8 histograms.
+12-26 18:14:55.036 I/ActivityManager(  525): Start proc 4050:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {app.familymoney/org.chromium.content.app.SandboxedProcessService0:0}
+12-26 18:14:55.204 I/cr_WebViewApkApp( 4050): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-26 18:14:55.205 I/cr_ChildProcessService( 4050): Creating new ChildProcessService pid=4050
+12-26 18:14:55.443 W/cr_media( 3975): BLUETOOTH_CONNECT permission is missing.
+12-26 18:14:55.444 W/cr_media( 3975): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-26 18:14:55.463 I/cr_LibraryLoader( 4050): Successfully loaded native library
+12-26 18:14:55.476 I/cr_CachingUmaRecorder( 4050): Flushed 2 samples from 2 histograms.
+12-26 18:14:56.082 I/cr_VariationsUtils( 2998): Throttling seed download job
+12-26 18:14:56.082 I/cr_VariationsUtils( 2998): Writing new seed to app's data directory
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): Exception in upload method
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.cd.g.a.f.e(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at java.lang.Thread.run(Thread.java:1012)
+12-26 18:14:56.114 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-26 18:14:56.185 D/CoreBackPreview(  525): Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c7f7923, mPriority=0, mIsAnimationCallback=false}
+12-26 18:14:56.639 I/ActivityTaskManager(  525): Displayed app.familymoney/.MainActivity for user 0: +2s831ms
+12-26 18:14:56.655 D/CoreBackPreview(  525): Window{67014d4 u0 Splash Screen app.familymoney EXITING}: Setting back callback null
+12-26 18:14:56.655 W/InputManager-JNI(  525): Input channel object '67014d4 Splash Screen app.familymoney (client)' was disposed without first being removed with the input manager!
+12-26 18:14:56.952 I/ImeTracker(  525): app.familymoney:906e176f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-26 18:14:56.952 I/ImeTracker(  525): app.familymoney:906e176f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:14:56.958 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 18:14:57.005 I/cr_WebViewApkApp( 4139): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:webview_apk
+12-26 18:14:57.335 I/cr_LibraryLoader( 4139): Successfully loaded native library
+12-26 18:14:57.524 W/cr_AWNetworkFetcherTask( 4139): IOException during downloadToFile.
+12-26 18:14:57.524 W/cr_AWNetworkFetcherTask( 4139): java.io.IOException: Cleartext HTTP traffic to edgedl.me.gvt1.com not permitted
+12-26 18:14:57.524 W/cr_AWNetworkFetcherTask( 4139): 	at com.android.okhttp.HttpHandler$CleartextURLFilter.checkURLPermitted(HttpHandler.java:127)
+12-26 18:14:57.524 W/cr_AWNetworkFetcherTask( 4139): 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:462)
+12-26 18:14:57.524 W/cr_AWNetworkFetcherTask( 4139): 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+12-26 18:14:57.524 W/cr_AWNetworkFetcherTask( 4139): 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+12-26 18:14:57.524 W/cr_AWNetworkFetcherTask( 4139): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-26 18:14:59.752 D/AppWidgetServiceImpl(  525): Provider info from ComponentInfo{app.familymoney/app.familymoney.QuickWidget} won't be persisted.
+12-26 18:14:59.753 D/AppWidgetServiceImpl(  525): Provider info from ComponentInfo{app.familymoney/app.familymoney.QuickWidget} won't be persisted.
+12-26 18:14:59.756 D/AppWidgetServiceImpl(  525): Provider info from ComponentInfo{app.familymoney/app.familymoney.QuickWidget} won't be persisted.
+12-26 18:15:00.096 D/AppWidgetServiceImpl(  525): Provider info from ComponentInfo{app.familymoney/app.familymoney.QuickWidget} won't be persisted.
+12-26 18:15:00.239 D/AppWidgetServiceImpl(  525): Provider info from ComponentInfo{app.familymoney/app.familymoney.QuickWidget} won't be persisted.
+12-26 18:15:00.416 D/AppWidgetServiceImpl(  525): Provider info from ComponentInfo{app.familymoney/app.familymoney.QuickWidget} won't be persisted.
+12-26 18:15:01.637 D/AndroidRuntime( 4635): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:01.639 I/AndroidRuntime( 4635): Using default boot image
+12-26 18:15:01.639 I/AndroidRuntime( 4635): Leaving lock profiling enabled
+12-26 18:15:01.811 D/AndroidRuntime( 4635): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:02.097 I/AiAiEcho( 1645): AppFetcherImplV2 updateApps package:[app.familymoney], userId:[0], reason:[package is added.].
+12-26 18:15:03.082 D/AndroidRuntime( 4635): Shutting down VM
+12-26 18:15:03.296 I/AiAiEcho( 1645): AppFetcherImpl onPackageChanged app.familymoney.
+12-26 18:15:03.296 I/AiAiEcho( 1645): AppIndexer Package:[app.familymoney] UserProfile:[0] Enabled:[true].
+12-26 18:15:03.296 I/AiAiEcho( 1645): AppFetcherImplV2 updateApps package:[app.familymoney], userId:[0], reason:[package is updated.].
+12-26 18:15:04.163 D/AndroidRuntime( 4687): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:04.171 I/AndroidRuntime( 4687): Using default boot image
+12-26 18:15:04.172 I/AndroidRuntime( 4687): Leaving lock profiling enabled
+12-26 18:15:04.483 D/AndroidRuntime( 4687): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:05.544 D/AndroidRuntime( 4687): Shutting down VM
+12-26 18:15:06.800 D/AndroidRuntime( 4738): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:06.820 I/AndroidRuntime( 4738): Using default boot image
+12-26 18:15:06.821 I/AndroidRuntime( 4738): Leaving lock profiling enabled
+12-26 18:15:06.967 D/AndroidRuntime( 4738): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:08.032 D/AndroidRuntime( 4738): Shutting down VM
+12-26 18:15:08.984 D/AndroidRuntime( 4785): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:08.988 I/AndroidRuntime( 4785): Using default boot image
+12-26 18:15:08.988 I/AndroidRuntime( 4785): Leaving lock profiling enabled
+12-26 18:15:09.080 D/AndroidRuntime( 4785): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:09.625 I/FontLog ( 1399): Package app.familymoney has no metadata [CONTEXT service_id=132 ]
+12-26 18:15:09.692 I/BlockstoreStorage( 1456): Clearing Blockstore Data for package app.familymoney [CONTEXT service_id=258 ]
+12-26 18:15:10.162 D/AndroidRuntime( 4785): Shutting down VM
+12-26 18:15:11.068 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 18:15:11.231 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{679e55e ActivityRecord{26d159d u0 app.familymoney/.MainActivity t8}} without a session Id
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): Exception in upload method
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.cd.g.a.f.e(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at java.lang.Thread.run(Thread.java:1012)
+12-26 18:15:11.441 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-26 18:15:12.390 D/AndroidRuntime( 4940): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:12.396 I/AndroidRuntime( 4940): Using default boot image
+12-26 18:15:12.396 I/AndroidRuntime( 4940): Leaving lock profiling enabled
+12-26 18:15:12.512 D/AndroidRuntime( 4940): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:13.560 D/AndroidRuntime( 4940): Shutting down VM
+12-26 18:15:14.443 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0xc0a1(WebEditText) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, true)
+12-26 18:15:14.445 I/ImeTracker( 3975): app.familymoney:110e6773: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-26 18:15:14.452 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0xc0a1(WebEditText) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, false)
+12-26 18:15:14.452 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{679e55e ActivityRecord{26d159d u0 app.familymoney/.MainActivity t8}} without a session Id
+12-26 18:15:14.514 I/AndroidIME( 1546): AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0xc0a1(WebEditText) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
+12-26 18:15:14.582 D/CoreBackPreview(  525): Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f936997, mPriority=0, mIsAnimationCallback=false}
+12-26 18:15:15.967 I/ImeTracker( 3975): app.familymoney:110e6773: onShown
+12-26 18:15:16.868 W/app.familymoney( 3975): Long monitor contention with owner main (3975) at android.view.InputDevice android.hardware.input.InputManagerGlobal.getInputDevice(int)(InputManagerGlobal.java:195) waiters=0 in void android.hardware.input.InputManagerGlobal.onInputDevicesChanged(int[]) for 132ms
+12-26 18:15:17.791 I/ImeTracker(  525): app.familymoney:2b5e2216: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+12-26 18:15:17.830 D/CoreBackPreview(  525): Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6bfd9eb, mPriority=0, mIsAnimationCallback=false}
+12-26 18:15:17.840 I/ImeTracker( 3975): app.familymoney:f7a9e469: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-26 18:15:17.840 I/ImeTracker(  525): app.familymoney:f7a9e469: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:15:17.840 I/ImeTracker( 3975): app.familymoney:2b5e2216: onHidden
+12-26 18:15:18.954 D/AndroidRuntime( 5161): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:18.958 I/AndroidRuntime( 5161): Using default boot image
+12-26 18:15:18.959 I/AndroidRuntime( 5161): Leaving lock profiling enabled
+12-26 18:15:19.105 D/AndroidRuntime( 5161): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:20.223 D/AndroidRuntime( 5161): Shutting down VM
+12-26 18:15:20.578 I/cr_CronetLibraryLoader( 4403): Cronet version: 113.0.5672.51, arch: x86_64
+12-26 18:15:21.276 I/ImeTracker( 3975): app.familymoney:30764376: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-26 18:15:21.283 I/ImeTracker(  525): app.familymoney:30764376: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:15:21.301 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, true)
+12-26 18:15:21.862 I/cr_CronetUrlRequestContext( 4403): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@8b05404
+12-26 18:15:24.392 I/cr_WebViewApkApp( 5303): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview
+12-26 18:15:25.300 D/AndroidRuntime( 5337): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:25.311 I/AndroidRuntime( 5337): Using default boot image
+12-26 18:15:25.317 I/AndroidRuntime( 5337): Leaving lock profiling enabled
+12-26 18:15:25.448 D/AndroidRuntime( 5337): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:26.338 E/FrameTracker( 3975): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@app.familymoney>
+12-26 18:15:26.527 D/AndroidRuntime( 5337): Shutting down VM
+12-26 18:15:27.484 D/AndroidRuntime( 5395): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:27.489 I/AndroidRuntime( 5395): Using default boot image
+12-26 18:15:27.489 I/AndroidRuntime( 5395): Leaving lock profiling enabled
+12-26 18:15:27.612 D/AndroidRuntime( 5395): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:28.081 E/FrameTracker( 3975): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@0@app.familymoney>
+12-26 18:15:28.681 D/AndroidRuntime( 5395): Shutting down VM
+12-26 18:15:29.798 D/AndroidRuntime( 5471): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:29.811 I/AndroidRuntime( 5471): Using default boot image
+12-26 18:15:29.811 I/AndroidRuntime( 5471): Leaving lock profiling enabled
+12-26 18:15:29.922 D/AndroidRuntime( 5471): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:30.990 D/AndroidRuntime( 5471): Shutting down VM
+12-26 18:15:31.263 D/cevx    ( 4403): Starting download: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif
+12-26 18:15:31.263 V/cevx    ( 4403): Is http uri, downloading (uri: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif)
+12-26 18:15:31.946 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x6002(Number) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, true)
+12-26 18:15:31.947 I/ImeTracker( 3975): app.familymoney:65620876: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-26 18:15:31.960 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x6002(Number) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, false)
+12-26 18:15:31.979 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{679e55e ActivityRecord{26d159d u0 app.familymoney/.MainActivity t8}} without a session Id
+12-26 18:15:32.021 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{679e55e ActivityRecord{26d159d u0 app.familymoney/.MainActivity t8}} without a session Id
+12-26 18:15:32.041 D/CoreBackPreview(  525): Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d09839e, mPriority=0, mIsAnimationCallback=false}
+12-26 18:15:34.604 I/ImeTracker( 3975): app.familymoney:65620876: onShown
+12-26 18:15:34.736 D/AndroidRuntime( 5603): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:34.740 I/AndroidRuntime( 5603): Using default boot image
+12-26 18:15:34.740 I/AndroidRuntime( 5603): Leaving lock profiling enabled
+12-26 18:15:34.877 D/AndroidRuntime( 5603): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:36.003 D/AndroidRuntime( 5603): Shutting down VM
+12-26 18:15:36.915 I/ImeTracker( 3975): app.familymoney:6ef9f75: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-26 18:15:36.916 I/ImeTracker( 3975): app.familymoney:6ef9f75: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-26 18:15:37.937 I/cr_CronetLibraryLoader( 5624): Cronet version: 113.0.5672.51, arch: x86_64
+12-26 18:15:39.016 I/ImeTracker(  525): app.familymoney:6a48cfe3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+12-26 18:15:39.022 D/CoreBackPreview(  525): Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@59e40e8, mPriority=0, mIsAnimationCallback=false}
+12-26 18:15:39.057 I/ImeTracker( 3975): app.familymoney:7c6e5585: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-26 18:15:39.057 I/ImeTracker(  525): app.familymoney:7c6e5585: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:15:39.057 I/ImeTracker( 3975): app.familymoney:6a48cfe3: onHidden
+12-26 18:15:40.103 D/AndroidRuntime( 5952): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:40.108 I/AndroidRuntime( 5952): Using default boot image
+12-26 18:15:40.108 I/AndroidRuntime( 5952): Leaving lock profiling enabled
+12-26 18:15:40.345 D/AndroidRuntime( 5952): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:41.503 D/AndroidRuntime( 5952): Shutting down VM
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): Exception in upload method
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.cd.g.a.f.e(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at java.lang.Thread.run(Thread.java:1012)
+12-26 18:15:42.396 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-26 18:15:42.499 I/ImeTracker( 3975): app.familymoney:6f88a030: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-26 18:15:42.499 I/ImeTracker(  525): app.familymoney:6f88a030: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:15:42.500 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, true)
+12-26 18:15:44.083 D/AndroidRuntime( 6062): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:44.088 I/AndroidRuntime( 6062): Using default boot image
+12-26 18:15:44.089 I/AndroidRuntime( 6062): Leaving lock profiling enabled
+12-26 18:15:44.257 D/AndroidRuntime( 6062): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:45.309 D/AndroidRuntime( 6062): Shutting down VM
+12-26 18:15:47.728 D/AndroidRuntime( 6164): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:47.735 I/AndroidRuntime( 6164): Using default boot image
+12-26 18:15:47.735 I/AndroidRuntime( 6164): Leaving lock profiling enabled
+12-26 18:15:47.860 D/AndroidRuntime( 6164): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:48.929 D/AndroidRuntime( 6164): Shutting down VM
+12-26 18:15:49.323 E/FrameTracker( 3975): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@0@app.familymoney>
+12-26 18:15:52.981 D/AndroidRuntime( 6230): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:15:52.985 I/AndroidRuntime( 6230): Using default boot image
+12-26 18:15:52.985 I/AndroidRuntime( 6230): Leaving lock profiling enabled
+12-26 18:15:53.064 D/AndroidRuntime( 6230): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:15:54.103 D/AndroidRuntime( 6230): Shutting down VM
+12-26 18:15:55.101 I/ActivityManager(  525): Force stopping app.familymoney appid=10192 user=0: from pid 6255
+12-26 18:15:55.104 I/ActivityManager(  525): Killing 3975:app.familymoney/u0a192 (adj 0): stop app.familymoney due to from pid 6255
+12-26 18:15:55.105 I/cr_ChildProcessService( 4050): Destroying ChildProcessService pid=4050
+12-26 18:15:55.105 W/ActivityTaskManager(  525): Force removing ActivityRecord{26d159d u0 app.familymoney/.MainActivity t8 f}}: app died, no saved state
+12-26 18:15:55.140 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@87cd72d TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=0 lastActiveTime=49533 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@858462} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:15:55.146 I/ImeTracker(  525): app.familymoney:9b662f26: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-26 18:15:55.150 I/ImeTracker(  525): app.familymoney:9b662f26: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:15:55.152 I/WindowManager(  525): WIN DEATH: Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity}
+12-26 18:15:55.152 W/InputManager-JNI(  525): Input channel object '6a7f0a app.familymoney/app.familymoney.MainActivity (client)' was disposed without first being removed with the input manager!
+12-26 18:15:55.183 W/WindowManager(  525): Failed to deliver inset control state change to w=Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity EXITING}
+12-26 18:15:55.255 V/ActivityManager(  525): Got obituary of 3975:app.familymoney
+12-26 18:15:55.460 V/WindowManager(  525): Sent Transition #8 createdAt=12-26 18:15:55.105 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=0 lastActiveTime=49533 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{6324ecc Task{50a6e99 #8 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:15:55.463 V/WindowManager(  525):     info={id=8 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6324ecc Task{50a6e99 #8 type=standard A=10192:app.familymoney}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x72a47a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{6fd202a Task{f468bb5 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x6cc3b82 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6dc77c2 token=android.os.Binder@a93fc0d})/@0xb030c00 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:15:55.481 W/WindowManager(  525): Exception thrown during dispatchAppVisibility Window{6a7f0a u0 app.familymoney/app.familymoney.MainActivity EXITING}
+12-26 18:15:55.509 D/CarrierSvcBindHelper( 1046): onHandleForceStop: [app.familymoney]
+12-26 18:15:56.303 V/SplashScreenExceptionList(  525): SplashScreen checking exception for package app.familymoney (target sdk:34) -> false
+12-26 18:15:56.325 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@68755e TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=111173 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@4f0cd3f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{6cac60c app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:15:56.336 I/ActivityTaskManager(  525): START u0 {flg=0x10000000 cmp=app.familymoney/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-26 18:15:56.362 D/CoreBackPreview(  525): Window{d208304 u0 Splash Screen app.familymoney}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4c6eee9, mPriority=0, mIsAnimationCallback=false}
+12-26 18:15:56.574 V/WindowManager(  525): Sent Transition #9 createdAt=12-26 18:15:56.248 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=111173 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{78537ed app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:15:56.586 V/WindowManager(  525):     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} m=OPEN f=NONE leash=Surface(name=Task=9)/@0x2f4696 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{6fd202a Task{f468bb5 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x6cc3b82 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:15:56.605 I/ActivityManager(  525): Start proc 6291:app.familymoney/u0a192 for next-top-activity {app.familymoney/app.familymoney.MainActivity}
+12-26 18:15:56.780 I/app.familymoney( 6291): Using CollectorTypeCC GC.
+12-26 18:15:56.781 W/app.familymoney( 6291): Unexpected CPU variant for x86: x86_64.
+12-26 18:15:56.781 W/app.familymoney( 6291): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-26 18:15:56.783 E/app.familymoney( 6291): Not starting debugger since process cannot load the jdwp agent.
+12-26 18:15:57.023 D/nativeloader( 6291): Configuring clns-6 for other apk /data/app/~~OR9Ns18ucV-vCutoYSrQow==/app.familymoney-hMbtQnF-Nt9t6HWLkB16Jg==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~OR9Ns18ucV-vCutoYSrQow==/app.familymoney-hMbtQnF-Nt9t6HWLkB16Jg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/app.familymoney
+12-26 18:15:57.030 V/GraphicsEnvironment( 6291): ANGLE GameManagerService for app.familymoney: false
+12-26 18:15:57.030 V/GraphicsEnvironment( 6291): app.familymoney is not listed in per-application setting
+12-26 18:15:57.049 W/app.familymoney( 6291): Entry not found
+12-26 18:15:57.084 I/cr_WVCFactoryProvider( 6291): Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-26 18:15:57.127 I/cr_LibraryLoader( 6291): Successfully loaded native library
+12-26 18:15:57.127 I/cr_CachingUmaRecorder( 6291): Flushed 8 samples from 8 histograms.
+12-26 18:15:57.148 I/cr_VariationsUtils( 6291): Loaded seed with age 70s
+12-26 18:15:57.221 I/ActivityManager(  525): Start proc 6318:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {app.familymoney/org.chromium.content.app.SandboxedProcessService0:0}
+12-26 18:15:57.319 W/cr_media( 6291): BLUETOOTH_CONNECT permission is missing.
+12-26 18:15:57.323 W/cr_media( 6291): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-26 18:15:57.357 D/CoreBackPreview(  525): Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b25e45e, mPriority=0, mIsAnimationCallback=false}
+12-26 18:15:57.390 I/cr_WebViewApkApp( 6318): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-26 18:15:57.429 I/cr_ChildProcessService( 6318): Creating new ChildProcessService pid=6318
+12-26 18:15:57.471 I/cr_LibraryLoader( 6318): Successfully loaded native library
+12-26 18:15:57.471 I/cr_CachingUmaRecorder( 6318): Flushed 2 samples from 2 histograms.
+12-26 18:15:57.681 I/ActivityTaskManager(  525): Displayed app.familymoney/.MainActivity for user 0: +1s388ms
+12-26 18:15:57.701 W/InputManager-JNI(  525): Input channel object 'd208304 Splash Screen app.familymoney (client)' was disposed without first being removed with the input manager!
+12-26 18:15:57.786 I/ImeTracker(  525): app.familymoney:59527ec3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-26 18:15:57.786 I/ImeTracker(  525): app.familymoney:59527ec3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:15:57.791 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 18:16:01.843 D/AndroidRuntime( 6429): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:01.854 I/AndroidRuntime( 6429): Using default boot image
+12-26 18:16:01.854 I/AndroidRuntime( 6429): Leaving lock profiling enabled
+12-26 18:16:02.019 D/AndroidRuntime( 6429): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:03.131 D/AndroidRuntime( 6429): Shutting down VM
+12-26 18:16:04.282 I/ActivityTaskManager(  525): START u0 {flg=0x10000000 cmp=app.familymoney/.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-26 18:16:04.291 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{app.familymoney/app.familymoney.MainActivity}
+12-26 18:16:09.625 D/AndroidRuntime( 6490): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:09.629 I/AndroidRuntime( 6490): Using default boot image
+12-26 18:16:09.629 I/AndroidRuntime( 6490): Leaving lock profiling enabled
+12-26 18:16:09.749 D/AndroidRuntime( 6490): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:10.800 D/AndroidRuntime( 6490): Shutting down VM
+12-26 18:16:13.858 D/AndroidRuntime( 6522): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:13.861 I/AndroidRuntime( 6522): Using default boot image
+12-26 18:16:13.861 I/AndroidRuntime( 6522): Leaving lock profiling enabled
+12-26 18:16:13.926 D/AndroidRuntime( 6522): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:14.948 D/AndroidRuntime( 6522): Shutting down VM
+12-26 18:16:15.887 D/AndroidRuntime( 6551): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:15.890 I/AndroidRuntime( 6551): Using default boot image
+12-26 18:16:15.890 I/AndroidRuntime( 6551): Leaving lock profiling enabled
+12-26 18:16:15.957 D/AndroidRuntime( 6551): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:16.990 D/AndroidRuntime( 6551): Shutting down VM
+12-26 18:16:17.858 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 18:16:19.344 D/AndroidRuntime( 6608): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:19.347 I/AndroidRuntime( 6608): Using default boot image
+12-26 18:16:19.347 I/AndroidRuntime( 6608): Leaving lock profiling enabled
+12-26 18:16:19.417 D/AndroidRuntime( 6608): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:20.456 D/AndroidRuntime( 6608): Shutting down VM
+12-26 18:16:22.821 D/AndroidRuntime( 6639): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:22.824 I/AndroidRuntime( 6639): Using default boot image
+12-26 18:16:22.824 I/AndroidRuntime( 6639): Leaving lock profiling enabled
+12-26 18:16:22.892 D/AndroidRuntime( 6639): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:23.918 D/AndroidRuntime( 6639): Shutting down VM
+12-26 18:16:26.284 D/AndroidRuntime( 6669): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:26.288 I/AndroidRuntime( 6669): Using default boot image
+12-26 18:16:26.288 I/AndroidRuntime( 6669): Leaving lock profiling enabled
+12-26 18:16:26.358 D/AndroidRuntime( 6669): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:27.386 D/AndroidRuntime( 6669): Shutting down VM
+12-26 18:16:29.739 D/AndroidRuntime( 6698): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:29.742 I/AndroidRuntime( 6698): Using default boot image
+12-26 18:16:29.742 I/AndroidRuntime( 6698): Leaving lock profiling enabled
+12-26 18:16:29.812 D/AndroidRuntime( 6698): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:30.835 D/AndroidRuntime( 6698): Shutting down VM
+12-26 18:16:31.743 D/AndroidRuntime( 6719): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:31.746 I/AndroidRuntime( 6719): Using default boot image
+12-26 18:16:31.746 I/AndroidRuntime( 6719): Leaving lock profiling enabled
+12-26 18:16:31.812 D/AndroidRuntime( 6719): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:32.831 D/AndroidRuntime( 6719): Shutting down VM
+12-26 18:16:33.741 D/AndroidRuntime( 6744): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:33.744 I/AndroidRuntime( 6744): Using default boot image
+12-26 18:16:33.744 I/AndroidRuntime( 6744): Leaving lock profiling enabled
+12-26 18:16:33.813 D/AndroidRuntime( 6744): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:35.143 D/AndroidRuntime( 6744): Shutting down VM
+12-26 18:16:38.830 D/AndroidRuntime( 6838): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:38.833 I/AndroidRuntime( 6838): Using default boot image
+12-26 18:16:38.833 I/AndroidRuntime( 6838): Leaving lock profiling enabled
+12-26 18:16:38.964 D/AndroidRuntime( 6838): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:40.010 D/AndroidRuntime( 6838): Shutting down VM
+12-26 18:16:40.913 D/AndroidRuntime( 6864): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:40.916 I/AndroidRuntime( 6864): Using default boot image
+12-26 18:16:40.916 I/AndroidRuntime( 6864): Leaving lock profiling enabled
+12-26 18:16:40.984 D/AndroidRuntime( 6864): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:42.010 D/AndroidRuntime( 6864): Shutting down VM
+12-26 18:16:42.916 D/AndroidRuntime( 6885): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:42.919 I/AndroidRuntime( 6885): Using default boot image
+12-26 18:16:42.919 I/AndroidRuntime( 6885): Leaving lock profiling enabled
+12-26 18:16:42.986 D/AndroidRuntime( 6885): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:44.043 D/AndroidRuntime( 6885): Shutting down VM
+12-26 18:16:46.176 D/AndroidRuntime( 6911): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:46.179 I/AndroidRuntime( 6911): Using default boot image
+12-26 18:16:46.179 I/AndroidRuntime( 6911): Leaving lock profiling enabled
+12-26 18:16:46.247 D/AndroidRuntime( 6911): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:47.266 D/AndroidRuntime( 6911): Shutting down VM
+12-26 18:16:49.429 D/AndroidRuntime( 6937): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:49.432 I/AndroidRuntime( 6937): Using default boot image
+12-26 18:16:49.432 I/AndroidRuntime( 6937): Leaving lock profiling enabled
+12-26 18:16:49.499 D/AndroidRuntime( 6937): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:50.530 D/AndroidRuntime( 6937): Shutting down VM
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): Exception in upload method
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.cd.g.a.f.e(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at java.lang.Thread.run(Thread.java:1012)
+12-26 18:16:51.150 E/cr_CronetUrlRequestContext( 1766): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-26 18:16:52.647 D/AndroidRuntime( 6985): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:52.650 I/AndroidRuntime( 6985): Using default boot image
+12-26 18:16:52.651 I/AndroidRuntime( 6985): Leaving lock profiling enabled
+12-26 18:16:52.717 D/AndroidRuntime( 6985): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:53.737 D/AndroidRuntime( 6985): Shutting down VM
+12-26 18:16:56.136 D/AndroidRuntime( 7029): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:16:56.140 I/AndroidRuntime( 7029): Using default boot image
+12-26 18:16:56.140 I/AndroidRuntime( 7029): Leaving lock profiling enabled
+12-26 18:16:56.210 D/AndroidRuntime( 7029): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:16:57.233 D/AndroidRuntime( 7029): Shutting down VM
+12-26 18:16:58.153 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@e0e50dc TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{com.google.android.documentsui/com.android.documentsui.picker.PickActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=2 lastActiveTime=173002 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@ee3a5e5} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{79798ba com.android.documentsui.picker.PickActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:17:00.038 V/WindowManager(  525): Sent Transition #11 createdAt=12-26 18:16:58.150 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{com.google.android.documentsui/com.android.documentsui.picker.PickActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=2 lastActiveTime=173002 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{f2dff0 com.android.documentsui.picker.PickActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:17:00.038 V/WindowManager(  525):     info={id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0x54b2d9f sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0xfe89b3e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:00.039 V/WindowManagerShell(  837): onTransitionReady android.os.BinderProxy@e0e50dc: {id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0x5f0e36b sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0xc9d9ec8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:00.065 V/WindowManagerShell(  837): Transition doesn't have explicit remote, search filters for match for {id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0x5f0e36b sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0xc9d9ec8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:00.065 V/WindowManagerShell(  837): start default transition animation, info = {id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0x5f0e36b sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2400) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0xc9d9ec8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:03.667 D/AndroidRuntime( 7217): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:03.672 I/AndroidRuntime( 7217): Using default boot image
+12-26 18:17:03.672 I/AndroidRuntime( 7217): Leaving lock profiling enabled
+12-26 18:17:03.938 D/AndroidRuntime( 7217): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:04.984 D/AndroidRuntime( 7217): Shutting down VM
+12-26 18:17:06.323 V/WindowManager(  525):     info={id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0x54b2d9f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0xfe89b3e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:06.325 V/WindowManagerShell(  837): onTransitionReady android.os.BinderProxy@c339a8c: {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0xf57a5d5 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0x496b1ea sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:06.325 V/WindowManagerShell(  837): Transition doesn't have explicit remote, search filters for match for {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0xf57a5d5 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0x496b1ea sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:06.326 V/WindowManagerShell(  837): start default transition animation, info = {id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{9f6702a u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity)/@0xf57a5d5 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=FILLS_TASK leash=Surface(name=ActivityRecord{c974a0e u0 app.familymoney/.MainActivity)/@0x496b1ea sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 18:17:06.888 I/ImeTracker(  525): app.familymoney:4f641176: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-26 18:17:06.888 I/ImeTracker(  525): app.familymoney:4f641176: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:17:06.900 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 18:17:11.611 D/AndroidRuntime( 7338): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:11.613 I/AndroidRuntime( 7338): Using default boot image
+12-26 18:17:11.614 I/AndroidRuntime( 7338): Leaving lock profiling enabled
+12-26 18:17:11.683 D/AndroidRuntime( 7338): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:12.700 D/AndroidRuntime( 7338): Shutting down VM
+12-26 18:17:14.822 D/AndroidRuntime( 7364): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:14.825 I/AndroidRuntime( 7364): Using default boot image
+12-26 18:17:14.825 I/AndroidRuntime( 7364): Leaving lock profiling enabled
+12-26 18:17:14.899 D/AndroidRuntime( 7364): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:15.931 D/AndroidRuntime( 7364): Shutting down VM
+12-26 18:17:18.073 D/AndroidRuntime( 7397): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:18.076 I/AndroidRuntime( 7397): Using default boot image
+12-26 18:17:18.076 I/AndroidRuntime( 7397): Leaving lock profiling enabled
+12-26 18:17:18.158 D/AndroidRuntime( 7397): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:19.177 D/AndroidRuntime( 7397): Shutting down VM
+12-26 18:17:20.076 D/AndroidRuntime( 7434): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:20.079 I/AndroidRuntime( 7434): Using default boot image
+12-26 18:17:20.079 I/AndroidRuntime( 7434): Leaving lock profiling enabled
+12-26 18:17:20.145 D/AndroidRuntime( 7434): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:21.166 D/AndroidRuntime( 7434): Shutting down VM
+12-26 18:17:22.063 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{978e628 ActivityRecord{c974a0e u0 app.familymoney/.MainActivity t9}} without a session Id
+12-26 18:17:23.318 D/AndroidRuntime( 7464): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:23.321 I/AndroidRuntime( 7464): Using default boot image
+12-26 18:17:23.321 I/AndroidRuntime( 7464): Leaving lock profiling enabled
+12-26 18:17:23.388 D/AndroidRuntime( 7464): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:24.410 D/AndroidRuntime( 7464): Shutting down VM
+12-26 18:17:25.277 D/CoreBackPreview(  525): Window{1cf7be2 u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6ed742e, mPriority=0, mIsAnimationCallback=false}
+12-26 18:17:27.908 D/AndroidRuntime( 7496): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:27.911 I/AndroidRuntime( 7496): Using default boot image
+12-26 18:17:27.911 I/AndroidRuntime( 7496): Leaving lock profiling enabled
+12-26 18:17:27.978 D/AndroidRuntime( 7496): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:29.011 D/AndroidRuntime( 7496): Shutting down VM
+12-26 18:17:29.950 D/CoreBackPreview(  525): Window{1cf7be2 u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback null
+12-26 18:17:29.965 W/InputManager-JNI(  525): Input channel object '1cf7be2 app.familymoney/app.familymoney.MainActivity (client)' was disposed without first being removed with the input manager!
+12-26 18:17:30.035 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{978e628 ActivityRecord{c974a0e u0 app.familymoney/.MainActivity t9}} without a session Id
+12-26 18:17:30.038 I/ImeTracker(  525): app.familymoney:29b67562: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-26 18:17:30.038 I/ImeTracker(  525): app.familymoney:29b67562: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:17:30.046 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 18:17:32.346 D/AndroidRuntime( 7527): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:32.349 I/AndroidRuntime( 7527): Using default boot image
+12-26 18:17:32.349 I/AndroidRuntime( 7527): Leaving lock profiling enabled
+12-26 18:17:32.416 D/AndroidRuntime( 7527): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:33.431 D/AndroidRuntime( 7527): Shutting down VM
+12-26 18:17:34.290 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@9b7699a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=2 lastActiveTime=209138 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c6112cb} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{d110aa8 com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:17:34.557 V/WindowManager(  525): Sent Transition #13 createdAt=12-26 18:17:34.287 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=2 lastActiveTime=209138 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{ecf7bb1 com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 18:17:37.769 D/AndroidRuntime( 7561): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 18:17:37.772 I/AndroidRuntime( 7561): Using default boot image
+12-26 18:17:37.772 I/AndroidRuntime( 7561): Leaving lock profiling enabled
+12-26 18:17:37.841 D/AndroidRuntime( 7561): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 18:17:38.861 D/AndroidRuntime( 7561): Shutting down VM
+12-26 18:17:39.710 V/GrantPermissionsViewModel(  838): Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10192 selectedPrecision=0 package=app.familymoney presentedButtons=9 clickedButton=1 isPermissionRationaleShown=false sessionId=5442152777714174740 targetSdk=34
+12-26 18:17:39.713 V/GrantPermissionsViewModel(  838): Permission grant result requestId=5442152777714174740 callingUid=10192 callingPackage=app.familymoney permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4 isPermissionRationaleShown=false
+12-26 18:17:39.822 I/ImeTracker(  525): app.familymoney:dd8a9236: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-26 18:17:39.822 I/ImeTracker(  525): app.familymoney:dd8a9236: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 18:17:39.835 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 20:31:08.714 I/ImeTracker(  525): app.familymoney:cfbb7098: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-26 20:31:08.714 I/ImeTracker(  525): app.familymoney:cfbb7098: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:31:08.717 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 20:31:09.873 I/ActivityTaskManager(  525): START u0 {flg=0x10000000 cmp=app.familymoney/.MainActivity} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+12-26 20:31:09.873 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{app.familymoney/app.familymoney.MainActivity}
+12-26 20:31:13.940 D/AndroidRuntime( 7727): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:13.943 I/AndroidRuntime( 7727): Using default boot image
+12-26 20:31:13.943 I/AndroidRuntime( 7727): Leaving lock profiling enabled
+12-26 20:31:14.008 D/AndroidRuntime( 7727): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:15.036 D/AndroidRuntime( 7727): Shutting down VM
+12-26 20:31:17.156 D/AndroidRuntime( 7753): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:17.159 I/AndroidRuntime( 7753): Using default boot image
+12-26 20:31:17.159 I/AndroidRuntime( 7753): Leaving lock profiling enabled
+12-26 20:31:17.224 D/AndroidRuntime( 7753): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:18.238 D/AndroidRuntime( 7753): Shutting down VM
+12-26 20:31:19.129 D/AndroidRuntime( 7773): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:19.132 I/AndroidRuntime( 7773): Using default boot image
+12-26 20:31:19.132 I/AndroidRuntime( 7773): Leaving lock profiling enabled
+12-26 20:31:19.196 D/AndroidRuntime( 7773): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:20.217 D/AndroidRuntime( 7773): Shutting down VM
+12-26 20:31:21.083 I/ImeTracker( 6291): app.familymoney:316874f6: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-26 20:31:21.084 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x6002(Number) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, true)
+12-26 20:31:21.088 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{978e628 ActivityRecord{c974a0e u0 app.familymoney/.MainActivity t9}} without a session Id
+12-26 20:31:21.088 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{978e628 ActivityRecord{c974a0e u0 app.familymoney/.MainActivity t9}} without a session Id
+12-26 20:31:21.089 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x6002(Number) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, false)
+12-26 20:31:21.102 D/CoreBackPreview(  525): Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d3dac8f, mPriority=0, mIsAnimationCallback=false}
+12-26 20:31:21.385 I/ImeTracker( 6291): app.familymoney:316874f6: onShown
+12-26 20:31:23.561 D/AndroidRuntime( 7819): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:23.565 I/AndroidRuntime( 7819): Using default boot image
+12-26 20:31:23.565 I/AndroidRuntime( 7819): Leaving lock profiling enabled
+12-26 20:31:23.650 D/AndroidRuntime( 7819): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:24.686 D/AndroidRuntime( 7819): Shutting down VM
+12-26 20:31:25.592 D/AndroidRuntime( 7840): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:25.594 I/AndroidRuntime( 7840): Using default boot image
+12-26 20:31:25.594 I/AndroidRuntime( 7840): Leaving lock profiling enabled
+12-26 20:31:25.678 D/AndroidRuntime( 7840): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:26.694 D/AndroidRuntime( 7840): Shutting down VM
+12-26 20:31:29.001 D/AndroidRuntime( 7867): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:29.004 I/AndroidRuntime( 7867): Using default boot image
+12-26 20:31:29.004 I/AndroidRuntime( 7867): Leaving lock profiling enabled
+12-26 20:31:29.070 D/AndroidRuntime( 7867): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:30.089 D/AndroidRuntime( 7867): Shutting down VM
+12-26 20:31:30.984 D/AndroidRuntime( 7887): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:30.987 I/AndroidRuntime( 7887): Using default boot image
+12-26 20:31:30.987 I/AndroidRuntime( 7887): Leaving lock profiling enabled
+12-26 20:31:31.053 D/AndroidRuntime( 7887): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:31.629 E/FrameTracker( 6291): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@app.familymoney>
+12-26 20:31:32.069 D/AndroidRuntime( 7887): Shutting down VM
+12-26 20:31:34.298 D/AndroidRuntime( 7914): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:34.301 I/AndroidRuntime( 7914): Using default boot image
+12-26 20:31:34.301 I/AndroidRuntime( 7914): Leaving lock profiling enabled
+12-26 20:31:34.367 D/AndroidRuntime( 7914): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:35.382 D/AndroidRuntime( 7914): Shutting down VM
+12-26 20:31:36.261 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@3bd83a8 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{com.android.intentresolver/com.android.intentresolver.ChooserActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=2 lastActiveTime=258290 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1be6ec1} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{e1a2666 com.android.intentresolver.ChooserActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:31:36.275 I/ImeTracker( 6291): app.familymoney:fa6175ae: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-26 20:31:36.277 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, true)
+12-26 20:31:36.282 D/CoreBackPreview(  525): Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e1451f1, mPriority=0, mIsAnimationCallback=false}
+12-26 20:31:36.328 I/ImeTracker( 6291): app.familymoney:2c4c4251: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-26 20:31:36.329 I/ImeTracker(  525): app.familymoney:2c4c4251: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:31:36.329 I/ImeTracker( 6291): app.familymoney:fa6175ae: onHidden
+12-26 20:31:36.794 V/WindowManager(  525): Sent Transition #16 createdAt=12-26 20:31:36.244 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{com.android.intentresolver/com.android.intentresolver.ChooserActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=2 lastActiveTime=258290 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{961f8c5 com.android.intentresolver.ChooserActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:31:41.729 D/AndroidRuntime( 7989): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:41.731 I/AndroidRuntime( 7989): Using default boot image
+12-26 20:31:41.731 I/AndroidRuntime( 7989): Leaving lock profiling enabled
+12-26 20:31:41.793 D/AndroidRuntime( 7989): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:42.812 D/AndroidRuntime( 7989): Shutting down VM
+12-26 20:31:43.704 D/AndroidRuntime( 8009): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:43.706 I/AndroidRuntime( 8009): Using default boot image
+12-26 20:31:43.706 I/AndroidRuntime( 8009): Leaving lock profiling enabled
+12-26 20:31:43.768 D/AndroidRuntime( 8009): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:44.782 D/AndroidRuntime( 8009): Shutting down VM
+12-26 20:31:45.642 I/MediaProvider( 1634): Deleted 0 1 0 0 0 0 0 items on external due to app.familymoney
+12-26 20:31:45.715 I/ImeTracker(  525): app.familymoney:23e2ae97: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-26 20:31:45.716 I/ImeTracker(  525): app.familymoney:23e2ae97: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:31:45.738 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 20:31:46.579 E/FrameTracker( 6291): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@0@app.familymoney>
+12-26 20:31:48.113 I/ActivityTaskManager(  525): moveTaskToBack: Task{9cefc2f #9 type=standard A=10192:app.familymoney}
+12-26 20:31:48.114 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@cdd4ca2 TransitionRequestInfo { type = TO_BACK, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=267678 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@edf2d33} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{d3df8f0 app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:31:48.209 V/WindowManager(  525): Sent Transition #18 createdAt=12-26 20:31:48.113 via request=TransitionRequestInfo { type = TO_BACK, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=267678 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{78537ed app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:31:48.209 V/WindowManager(  525):     info={id=18 t=TO_BACK f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6fd202a Task{f468bb5 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x6cc3b82 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0x2f4696 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6dc77c2 token=android.os.Binder@a93fc0d})/@0xb030c00 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 20:31:49.154 I/ActivityTaskManager(  525): START u0 {flg=0x10000000 cmp=app.familymoney/.MainActivity} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-26 20:31:49.155 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@77661a1 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=270159 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@2accfc6} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{406fb87 app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:31:49.156 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{app.familymoney/app.familymoney.MainActivity}
+12-26 20:31:49.167 V/WindowManager(  525): Sent Transition #19 createdAt=12-26 20:31:49.153 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} topActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=1 lastActiveTime=270159 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{78537ed app.familymoney.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:31:49.167 V/WindowManager(  525):     info={id=19 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0x2f4696 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{6fd202a Task{f468bb5 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x6cc3b82 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 20:31:49.540 I/ImeTracker(  525): app.familymoney:b0608e0b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-26 20:31:49.540 I/ImeTracker(  525): app.familymoney:b0608e0b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:31:49.551 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 20:31:53.426 D/AndroidRuntime( 8079): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:53.429 I/AndroidRuntime( 8079): Using default boot image
+12-26 20:31:53.429 I/AndroidRuntime( 8079): Leaving lock profiling enabled
+12-26 20:31:53.491 D/AndroidRuntime( 8079): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:54.505 D/AndroidRuntime( 8079): Shutting down VM
+12-26 20:31:56.610 D/AndroidRuntime( 8105): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:56.613 I/AndroidRuntime( 8105): Using default boot image
+12-26 20:31:56.613 I/AndroidRuntime( 8105): Leaving lock profiling enabled
+12-26 20:31:56.676 D/AndroidRuntime( 8105): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:31:57.706 D/AndroidRuntime( 8105): Shutting down VM
+12-26 20:31:59.822 D/AndroidRuntime( 8132): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:31:59.824 I/AndroidRuntime( 8132): Using default boot image
+12-26 20:31:59.824 I/AndroidRuntime( 8132): Leaving lock profiling enabled
+12-26 20:31:59.886 D/AndroidRuntime( 8132): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:00.904 D/AndroidRuntime( 8132): Shutting down VM
+12-26 20:32:01.792 D/AndroidRuntime( 8153): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:01.795 I/AndroidRuntime( 8153): Using default boot image
+12-26 20:32:01.795 I/AndroidRuntime( 8153): Leaving lock profiling enabled
+12-26 20:32:01.860 D/AndroidRuntime( 8153): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:02.879 D/AndroidRuntime( 8153): Shutting down VM
+12-26 20:32:05.007 D/AndroidRuntime( 8179): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:05.009 I/AndroidRuntime( 8179): Using default boot image
+12-26 20:32:05.009 I/AndroidRuntime( 8179): Leaving lock profiling enabled
+12-26 20:32:05.074 D/AndroidRuntime( 8179): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:06.098 D/AndroidRuntime( 8179): Shutting down VM
+12-26 20:32:08.209 D/AndroidRuntime( 8205): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:08.212 I/AndroidRuntime( 8205): Using default boot image
+12-26 20:32:08.212 I/AndroidRuntime( 8205): Leaving lock profiling enabled
+12-26 20:32:08.277 D/AndroidRuntime( 8205): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:09.298 D/AndroidRuntime( 8205): Shutting down VM
+12-26 20:32:10.150 I/ImeTracker( 6291): app.familymoney:9d3a82c5: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-26 20:32:10.152 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{978e628 ActivityRecord{c974a0e u0 app.familymoney/.MainActivity t9}} without a session Id
+12-26 20:32:10.152 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, true)
+12-26 20:32:10.157 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x12000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, false)
+12-26 20:32:10.171 D/CoreBackPreview(  525): Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c2769db, mPriority=0, mIsAnimationCallback=false}
+12-26 20:32:10.435 I/ImeTracker( 6291): app.familymoney:9d3a82c5: onShown
+12-26 20:32:12.048 D/AndroidRuntime( 8238): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:12.051 I/AndroidRuntime( 8238): Using default boot image
+12-26 20:32:12.051 I/AndroidRuntime( 8238): Leaving lock profiling enabled
+12-26 20:32:12.117 D/AndroidRuntime( 8238): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:13.655 D/AndroidRuntime( 8238): Shutting down VM
+12-26 20:32:14.524 I/ImeTracker(  525): app.familymoney:68674fca: onRequestShow at ORIGIN_SERVER_START_INPUT reason ATTACH_NEW_INPUT
+12-26 20:32:14.524 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x12000002 privateImeOptions=null actionName=GO actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, true)
+12-26 20:32:14.525 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x12000002 privateImeOptions=null actionName=GO actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=-1 fieldName=null extras=null}, true)
+12-26 20:32:14.526 I/ImeTracker( 6291): app.familymoney:d5873635: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-26 20:32:14.528 D/ContentCapturePerUserService(  525): Notified activity assist data for activity: Token{978e628 ActivityRecord{c974a0e u0 app.familymoney/.MainActivity t9}} without a session Id
+12-26 20:32:14.542 I/ImeTracker( 6291): app.familymoney:68674fca: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-26 20:32:14.544 I/ImeTracker( 6291): app.familymoney:d5873635: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-26 20:32:16.462 I/ImeTracker(  525): app.familymoney:b1e1c1e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+12-26 20:32:16.483 D/CoreBackPreview(  525): Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d6f2e5f, mPriority=0, mIsAnimationCallback=false}
+12-26 20:32:16.503 I/ImeTracker( 6291): app.familymoney:271dd531: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-26 20:32:16.505 I/ImeTracker(  525): app.familymoney:271dd531: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:32:16.506 I/ImeTracker( 6291): app.familymoney:b1e1c1e: onHidden
+12-26 20:32:17.525 D/AndroidRuntime( 8283): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:17.528 I/AndroidRuntime( 8283): Using default boot image
+12-26 20:32:17.528 I/AndroidRuntime( 8283): Leaving lock profiling enabled
+12-26 20:32:17.593 D/AndroidRuntime( 8283): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:18.630 D/AndroidRuntime( 8283): Shutting down VM
+12-26 20:32:19.516 I/ImeTracker( 6291): app.familymoney:a8cdda43: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-26 20:32:19.516 I/ImeTracker(  525): app.familymoney:a8cdda43: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:32:19.517 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, true)
+12-26 20:32:19.629 D/BiometricService/PreAuthInfo(  525): Package: app.familymoney Sensor ID: 4 Modality: 8 Status: 7
+12-26 20:32:19.631 D/BiometricService/PreAuthInfo(  525): Package: app.familymoney Sensor ID: 0 Modality: 2 Status: 7
+12-26 20:32:20.675 E/FrameTracker( 6291): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@app.familymoney>
+12-26 20:32:22.728 I/ActivityManager(  525): Force stopping app.familymoney appid=10192 user=0: from pid 8308
+12-26 20:32:22.729 I/ActivityManager(  525): Killing 6291:app.familymoney/u0a192 (adj 0): stop app.familymoney due to from pid 8308
+12-26 20:32:22.730 I/cr_ChildProcessService( 6318): Destroying ChildProcessService pid=6318
+12-26 20:32:22.730 W/ActivityTaskManager(  525): Force removing ActivityRecord{c974a0e u0 app.familymoney/.MainActivity t9 f}}: app died, no saved state
+12-26 20:32:22.731 V/WindowManagerShell(  837): Transition requested: android.os.BinderProxy@abf8c5e TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=0 lastActiveTime=271201 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f07983f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:32:22.746 I/WindowManager(  525): WIN DEATH: Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity}
+12-26 20:32:22.746 W/InputManager-JNI(  525): Input channel object '51f0374 app.familymoney/app.familymoney.MainActivity (client)' was disposed without first being removed with the input manager!
+12-26 20:32:22.746 I/ImeTracker(  525): app.familymoney:a4f32435: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-26 20:32:22.747 I/ImeTracker(  525): app.familymoney:a4f32435: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:32:22.772 W/WindowManager(  525): Failed to deliver inset control state change to w=Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity EXITING}
+12-26 20:32:22.787 D/CarrierSvcBindHelper( 1046): onHandleForceStop: [app.familymoney]
+12-26 20:32:22.787 V/ActivityManager(  525): Got obituary of 6291:app.familymoney
+12-26 20:32:22.860 V/SplashScreenExceptionList(  525): SplashScreen checking exception for package app.familymoney (target sdk:34) -> false
+12-26 20:32:22.861 I/ActivityTaskManager(  525): Add Task{9cefc2f #9 type=standard A=10192:app.familymoney} to hidden list because adding Task{187eb35 #10 type=standard A=10192:app.familymoney}
+12-26 20:32:22.863 I/ActivityTaskManager(  525): START u0 {flg=0x10000000 cmp=app.familymoney/.MainActivity} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+12-26 20:32:22.910 I/ActivityManager(  525): Start proc 8321:app.familymoney/u0a192 for next-top-activity {app.familymoney/app.familymoney.MainActivity}
+12-26 20:32:22.972 I/app.familymoney( 8321): Using CollectorTypeCC GC.
+12-26 20:32:22.973 W/app.familymoney( 8321): Unexpected CPU variant for x86: x86_64.
+12-26 20:32:22.973 W/app.familymoney( 8321): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-26 20:32:22.976 E/app.familymoney( 8321): Not starting debugger since process cannot load the jdwp agent.
+12-26 20:32:22.982 D/CoreBackPreview(  525): Window{902a04 u0 Splash Screen app.familymoney}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@40f566e, mPriority=0, mIsAnimationCallback=false}
+12-26 20:32:22.994 W/WindowManager(  525): Failed to deliver inset control state change to w=Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity EXITING}
+12-26 20:32:23.089 D/nativeloader( 8321): Configuring clns-6 for other apk /data/app/~~OR9Ns18ucV-vCutoYSrQow==/app.familymoney-hMbtQnF-Nt9t6HWLkB16Jg==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~OR9Ns18ucV-vCutoYSrQow==/app.familymoney-hMbtQnF-Nt9t6HWLkB16Jg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/app.familymoney
+12-26 20:32:23.109 V/GraphicsEnvironment( 8321): ANGLE GameManagerService for app.familymoney: false
+12-26 20:32:23.109 V/GraphicsEnvironment( 8321): app.familymoney is not listed in per-application setting
+12-26 20:32:23.252 V/WindowManager(  525): Sent Transition #20 createdAt=12-26 20:32:22.730 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=app.familymoney/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{app.familymoney/app.familymoney.MainActivity} numActivities=0 lastActiveTime=271201 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-26 20:32:23.252 V/WindowManager(  525):     info={id=20 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{28f2815 Task{187eb35 #10 type=standard A=10192:app.familymoney}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=10)/@0xebacbff sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{ea24604 Task{9cefc2f #9 type=standard A=10192:app.familymoney}}} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x2f4696 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6dc77c2 token=android.os.Binder@a93fc0d})/@0xb030c00 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 20:32:23.259 W/app.familymoney( 8321): Entry not found
+12-26 20:32:23.265 W/WindowManager(  525): Exception thrown during dispatchAppVisibility Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity EXITING}
+12-26 20:32:23.267 W/WindowManager(  525): Failed to deliver inset control state change to w=Window{51f0374 u0 app.familymoney/app.familymoney.MainActivity EXITING}
+12-26 20:32:23.322 I/cr_WVCFactoryProvider( 8321): Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-26 20:32:23.328 I/cr_VariationsUtils( 8321): Failed reading seed file "/data/user/0/app.familymoney/app_webview/variations_seed_new"
+12-26 20:32:23.342 I/cr_LibraryLoader( 8321): Successfully loaded native library
+12-26 20:32:23.343 I/cr_CachingUmaRecorder( 8321): Flushed 8 samples from 8 histograms.
+12-26 20:32:23.343 I/cr_VariationsUtils( 8321): Loaded seed with age 8256s
+12-26 20:32:23.374 I/ActivityManager(  525): Start proc 8352:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for  {app.familymoney/org.chromium.content.app.SandboxedProcessService0:0}
+12-26 20:32:23.390 I/cr_WebViewApkApp( 8352): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-26 20:32:23.403 I/cr_ChildProcessService( 8352): Creating new ChildProcessService pid=8352
+12-26 20:32:23.452 I/cr_LibraryLoader( 8352): Successfully loaded native library
+12-26 20:32:23.453 I/cr_CachingUmaRecorder( 8352): Flushed 2 samples from 2 histograms.
+12-26 20:32:23.457 W/cr_media( 8321): BLUETOOTH_CONNECT permission is missing.
+12-26 20:32:23.463 W/cr_media( 8321): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-26 20:32:23.478 D/CoreBackPreview(  525): Window{894becb u0 app.familymoney/app.familymoney.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8447eb5, mPriority=0, mIsAnimationCallback=false}
+12-26 20:32:23.740 I/ActivityTaskManager(  525): Displayed app.familymoney/.MainActivity for user 0: +894ms
+12-26 20:32:23.798 W/InputManager-JNI(  525): Input channel object '902a04 Splash Screen app.familymoney (client)' was disposed without first being removed with the input manager!
+12-26 20:32:23.808 D/CoreBackPreview(  525): Window{902a04 u0 Splash Screen app.familymoney EXITING}: Setting back callback null
+12-26 20:32:23.810 I/ImeTracker(  525): app.familymoney:fcacc6dd: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-26 20:32:23.810 I/ImeTracker(  525): app.familymoney:fcacc6dd: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-26 20:32:23.891 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 20:32:27.842 D/AndroidRuntime( 8430): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:27.845 I/AndroidRuntime( 8430): Using default boot image
+12-26 20:32:27.845 I/AndroidRuntime( 8430): Leaving lock profiling enabled
+12-26 20:32:27.910 D/AndroidRuntime( 8430): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:28.967 D/AndroidRuntime( 8430): Shutting down VM
+12-26 20:32:30.079 D/AndroidRuntime( 8472): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:30.082 I/AndroidRuntime( 8472): Using default boot image
+12-26 20:32:30.082 I/AndroidRuntime( 8472): Leaving lock profiling enabled
+12-26 20:32:30.150 D/AndroidRuntime( 8472): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:31.165 D/AndroidRuntime( 8472): Shutting down VM
+12-26 20:32:32.020 I/GoogleInputMethodService( 1546): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=app.familymoney fieldId=0 fieldName=null extras=null}, false)
+12-26 20:32:33.278 D/AndroidRuntime( 8498): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:33.281 I/AndroidRuntime( 8498): Using default boot image
+12-26 20:32:33.281 I/AndroidRuntime( 8498): Leaving lock profiling enabled
+12-26 20:32:33.349 D/AndroidRuntime( 8498): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:34.362 D/AndroidRuntime( 8498): Shutting down VM
+12-26 20:32:36.484 D/AndroidRuntime( 8523): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:36.487 I/AndroidRuntime( 8523): Using default boot image
+12-26 20:32:36.487 I/AndroidRuntime( 8523): Leaving lock profiling enabled
+12-26 20:32:36.552 D/AndroidRuntime( 8523): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:37.567 D/AndroidRuntime( 8523): Shutting down VM
+12-26 20:32:38.614 W/ProcessStats(  525): Tracking association SourceState{9f3964d app.familymoney/10192 BTop #14235} whose proc state 2 is better than process ProcessState{f143e8f com.google.android.gms.persistent/10131 pkg=com.google.android.gms} proc state 4 (196 skipped)
+12-26 20:32:39.678 D/AndroidRuntime( 8548): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:39.681 I/AndroidRuntime( 8548): Using default boot image
+12-26 20:32:39.681 I/AndroidRuntime( 8548): Leaving lock profiling enabled
+12-26 20:32:39.746 D/AndroidRuntime( 8548): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:40.762 D/AndroidRuntime( 8548): Shutting down VM
+12-26 20:32:44.897 D/AndroidRuntime( 8578): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:44.900 I/AndroidRuntime( 8578): Using default boot image
+12-26 20:32:44.900 I/AndroidRuntime( 8578): Leaving lock profiling enabled
+12-26 20:32:44.964 D/AndroidRuntime( 8578): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:45.979 D/AndroidRuntime( 8578): Shutting down VM
+12-26 20:32:47.486 V/WindowManager(  525):     info={id=21 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6fd202a Task{f468bb5 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x6cc3b82 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{28f2815 Task{187eb35 #10 type=standard A=10192:app.familymoney}}} m=TO_BACK f=NONE leash=Surface(name=Task=10)/@0xebacbff sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{6dc77c2 token=android.os.Binder@a93fc0d})/@0xb030c00 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-26 20:32:53.302 D/AndroidRuntime( 8646): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:53.305 I/AndroidRuntime( 8646): Using default boot image
+12-26 20:32:53.305 I/AndroidRuntime( 8646): Leaving lock profiling enabled
+12-26 20:32:53.370 D/AndroidRuntime( 8646): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:54.396 D/AndroidRuntime( 8646): Shutting down VM
+12-26 20:32:55.300 D/AndroidRuntime( 8666): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:32:55.303 I/AndroidRuntime( 8666): Using default boot image
+12-26 20:32:55.303 I/AndroidRuntime( 8666): Leaving lock profiling enabled
+12-26 20:32:55.373 D/AndroidRuntime( 8666): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:32:56.385 D/AndroidRuntime( 8666): Shutting down VM
+12-26 20:33:02.012 D/AndroidRuntime( 8705): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:33:02.015 I/AndroidRuntime( 8705): Using default boot image
+12-26 20:33:02.015 I/AndroidRuntime( 8705): Leaving lock profiling enabled
+12-26 20:33:02.083 D/AndroidRuntime( 8705): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:33:03.166 D/AndroidRuntime( 8705): Shutting down VM
+12-26 20:33:04.060 D/AndroidRuntime( 8725): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:33:04.062 I/AndroidRuntime( 8725): Using default boot image
+12-26 20:33:04.063 I/AndroidRuntime( 8725): Leaving lock profiling enabled
+12-26 20:33:04.128 D/AndroidRuntime( 8725): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:33:05.189 D/AndroidRuntime( 8725): Shutting down VM
+12-26 20:33:07.502 D/AndroidRuntime( 8751): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-26 20:33:07.505 I/AndroidRuntime( 8751): Using default boot image
+12-26 20:33:07.505 I/AndroidRuntime( 8751): Leaving lock profiling enabled
+12-26 20:33:07.568 D/AndroidRuntime( 8751): Calling main entry com.android.commands.uiautomator.Launcher
+12-26 20:33:08.640 D/AndroidRuntime( 8751): Shutting down VM

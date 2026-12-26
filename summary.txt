@@ -1,0 +1,27 @@
+OK   installs
+OK   opens to the first screen
+OK   no crash: first open
+OK   creates a wallet
+OK   saves an entry with the calculator
+OK   no crash: first entry
+OK   entry is still there after closing the app
+OK   widget and shortcut link opens the income form
+OK   Back closes the form, not the app
+OK   all tabs open
+OK   Arabic
+OK   Android save dialog opens
+OK   Excel file saved and readable
+OK   no crash: export
+OK   daily reminder alarm is set
+OK   reminder notification appears
+OK   no crash: reminders
+OK   photo chooser opens with camera
+OK   returns from the chooser
+OK   no crash: photo chooser
+FAIL locked after restart  | 
+OK   screen capture is blocked while a PIN is set
+OK   PIN unlocks
+OK   no crash: PIN
+OK   widget is offered on the home screen
+OK   no page errors in the log
+FAILED: locked after restart
