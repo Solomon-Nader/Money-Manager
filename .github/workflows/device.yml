@@ -21,11 +21,13 @@ jobs:
           sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
           echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          export ANDROID_AVD_HOME="$HOME/.android/avd"; mkdir -p "$ANDROID_AVD_HOME"
           I="system-images;android-${{ matrix.api }};google_apis;x86_64"
-          (yes || true) | sdkmanager --install emulator platform-tools "$I" | tail -3
+          (yes || true) | sdkmanager --install emulator platform-tools "$I" > /dev/null
           echo no | avdmanager create avd -n phone -k "$I" -d pixel_6 --force
           nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -memory 3072 > emu.log 2>&1 &
-          timeout 420 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done; echo booted' || (tail -40 emu.log; exit 1)
+          sleep 8; grep -q "Unknown AVD" emu.log && (cat emu.log; exit 1)
+          timeout 300 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done; echo booted' || (tail -40 emu.log; exit 1)
           sleep 15; adb shell input keyevent 82
       - name: Use the app
         run: timeout 1500 python3 -u test/device.py
