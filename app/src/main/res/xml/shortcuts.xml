@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="e" android:enabled="true" android:icon="@drawable/sc_plus" android:shortcutShortLabel="@string/expense">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.familymoney" android:targetClass="app.familymoney.MainActivity"><extra android:name="go" android:value="e" /></intent>
+    </shortcut>
+    <shortcut android:shortcutId="i" android:enabled="true" android:icon="@drawable/sc_in" android:shortcutShortLabel="@string/income">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.familymoney" android:targetClass="app.familymoney.MainActivity"><extra android:name="go" android:value="i" /></intent>
+    </shortcut>
+    <shortcut android:shortcutId="t" android:enabled="true" android:icon="@drawable/sc_tr" android:shortcutShortLabel="@string/transfer">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="app.familymoney" android:targetClass="app.familymoney.MainActivity"><extra android:name="go" android:value="t" /></intent>
+    </shortcut>
+</shortcuts>

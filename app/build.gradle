@@ -1,0 +1,25 @@
+plugins { id 'com.android.application' }
+
+// The signing key is never kept in this repository. The build workflow restores it from repository secrets when they
+// are set. Without it the APK gets a temporary key: fine for testing, but it cannot update an installed copy.
+def key = new Properties()
+def keyFile = file('../signing/signing.properties')
+if (keyFile.exists()) keyFile.withInputStream { key.load(it) }
+
+android {
+    namespace 'app.familymoney'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'app.familymoney'
+        minSdk 26
+        targetSdk 34
+        versionCode = (System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int // each build counts up, so updates install over older ones
+        versionName '1.0'
+    }
+    signingConfigs {
+        if (keyFile.exists()) app { storeFile file('../signing/family-money.jks'); storeType 'pkcs12'; storePassword key.password; keyAlias 'app'; keyPassword key.password }
+    }
+    buildTypes { release { signingConfig = keyFile.exists() ? signingConfigs.app : signingConfigs.debug; minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false; abortOnError false }
+}

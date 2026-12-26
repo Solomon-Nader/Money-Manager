@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Family Money</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data: blob:;connect-src 'self' https:;manifest-src 'self';worker-src 'self';base-uri 'none';form-action 'none'">
+<meta name="theme-color" content="#14110f">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><div class="in"><div class="top"><button id="wname" data-a="wallets"></button><button id="sync" data-a="sheet:sync" aria-live="polite"></button><button class="ib" id="bsearch" data-a="tab:search" hidden></button><button class="lg" id="blang" data-a="lang"></button></div><div id="hero"></div></div></header>
+<main class="in" id="view"></main>
+<button id="add" data-a="new" hidden></button>
+<nav id="nav" hidden><div></div></nav>
+<dialog id="dlg" aria-labelledby="dt"><div id="dc"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="xlsx.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
